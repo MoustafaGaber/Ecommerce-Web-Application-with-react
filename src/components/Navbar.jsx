@@ -17,7 +17,7 @@ export default function Navbar() {
     <header className="w-full bg-slate-900 text-white p-3 sticky top-0 z-20 shadow-md">
       <div className="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-3">
         <div className="text-xl font-bold text-cyan-300">
-          <Link to="/products">Ecommerce</Link>
+          <Link to="/products">Ecommerce Safi</Link>
         </div>
         <div className="flex items-center gap-4 text-sm">
           <NavLink
