@@ -7,6 +7,7 @@ import {
 } from "../redux/cartSlice";
 import { useMemo } from "react";
 
+
 export default function CartPage() {
   const dispatch = useDispatch();
   const { items, cartId } = useSelector((state) => state.cart);
